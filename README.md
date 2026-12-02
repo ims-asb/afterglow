@@ -21,4 +21,4 @@ npx serve .
 
 ## ai disclosure
 
-i (luke) used claude to help make this. it helped me write the code for the scrolling sunset and the layout, put together the faq from other ysws faqs, and test different versions of the logo. the name, colors, fonts, wording, and how the program works are my decisions, and i understand the code and can change it myself.
+i (luke) used claude to help make this. it helped me write the code for the scrolling sunset and the layout, put together the faq from other ysws faqs, and test different versions of the logo. the name, colors, fonts, wording, and how the program works were all me, and i understand the code and can change it myself.
